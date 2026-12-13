@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 46" width="600" height="46" role="img" aria-labelledby="title">
+  <title id="title">Aspiring AI &amp; Automation Developer</title>
+  <style>
+    svg { color: #4338a5; }
+    text { fill: currentColor; font: 22px ui-monospace, Consolas, monospace; }
+    .line { opacity: 0; animation: show 25s linear infinite; animation-delay: var(--delay); }
+    .ink { stroke: currentColor; stroke-width: 2; animation: type 25s linear infinite; animation-delay: var(--delay); }
+    @keyframes show { 0%, 19.99% { opacity: 1; } 20%, 100% { opacity: 0; } }
+    @keyframes type {
+      0% { transform: translateX(0); animation-timing-function: steps(28, end); }
+      10%, 16% { transform: translateX(var(--length)); animation-timing-function: steps(20, end); }
+      19.8%, 100% { transform: translateX(0); }
+    }
+    @media (prefers-color-scheme: dark) { svg { color: #bcb1ff; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .ink { display: none; }
+      .line:first-of-type { display: inline; opacity: 1; animation: none; }
+      .line:first-of-type text { mask: none; }
+    }
+  </style>
+  <g class="line" style="--delay:0s;--length:448px" transform="translate(76)">
+    <mask id="type-1"><path class="ink" d="M-448 23H0" style="stroke:white;stroke-width:46"/></mask>
+    <text y="29" textLength="448" lengthAdjust="spacingAndGlyphs" mask="url(#type-1)">Aspiring AI &amp; Automation Developer</text>
+    <path class="ink" d="M0 11v25"/>
+  </g>
+  <g class="line" style="--delay:-20s;--length:182px" transform="translate(209)">
+    <mask id="type-2"><path class="ink" d="M-182 23H0" style="stroke:white;stroke-width:46"/></mask>
+    <text y="29" textLength="182" lengthAdjust="spacingAndGlyphs" mask="url(#type-2)">Student at UTT</text>
+    <path class="ink" d="M0 11v25"/>
+  </g>
+  <g class="line" style="--delay:-15s;--length:533px" transform="translate(33.5)">
+    <mask id="type-3"><path class="ink" d="M-533 23H0" style="stroke:white;stroke-width:46"/></mask>
+    <text y="29" textLength="533" lengthAdjust="spacingAndGlyphs" mask="url(#type-3)">Exploring AI Agents &amp; Intelligent Systems</text>
+    <path class="ink" d="M0 11v25"/>
+  </g>
+  <g class="line" style="--delay:-10s;--length:540px" transform="translate(30)">
+    <mask id="type-4"><path class="ink" d="M-540 23H0" style="stroke:white;stroke-width:46"/></mask>
+    <text y="29" textLength="540" lengthAdjust="spacingAndGlyphs" mask="url(#type-4)">Building Software &amp; Automation Solutions</text>
+    <path class="ink" d="M0 11v25"/>
+  </g>
+  <g class="line" style="--delay:-5s;--length:418px" transform="translate(91)">
+    <mask id="type-5"><path class="ink" d="M-418 23H0" style="stroke:white;stroke-width:46"/></mask>
+    <text y="29" textLength="418" lengthAdjust="spacingAndGlyphs" mask="url(#type-5)">Always Learning, Always Building</text>
+    <path class="ink" d="M0 11v25"/>
+  </g>
+</svg>

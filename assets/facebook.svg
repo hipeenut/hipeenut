@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 34" role="img" aria-labelledby="title">
+  <title id="title">Facebook</title>
+  <rect width="116" height="34" rx="8" fill="#2249a2"/>
+  <path d="M21 26v-8h2.7l.4-3.1H21v-2c0-.9.3-1.6 1.6-1.6H24V8.5a19 19 0 0 0-2.3-.2c-2.4 0-4.1 1.5-4.1 4.2v2.4H15V18h2.6v8z" fill="#fff"/>
+  <text x="36" y="22" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="650">Facebook</text>
+</svg>
