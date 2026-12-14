@@ -36,9 +36,9 @@ I'm a student at the **University of Transport Technology (UTT)** and an aspirin
 
 ## GitHub Activity
 
-<a href="https://github.com/iamhailam#contribution-activity"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/activity.svg" width="720" alt="Daily GitHub contributions over the last year"></a>
+<a href="https://github.com/iamhailam?tab=overview"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/activity.svg" width="720" alt="Weekly GitHub contributions over the last year"></a>
 
-[View my contribution history on GitHub](https://github.com/iamhailam#contribution-activity)
+[View my contribution calendar on GitHub](https://github.com/users/iamhailam/contributions)
 
 ## GitHub Trophies
 
