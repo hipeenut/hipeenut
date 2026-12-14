@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="208" viewBox="0 0 560 208" role="img" aria-labelledby="title">
+<title id="title">GitHub milestone counters</title>
+<style>
+  svg { color: #202752; font-family: system-ui, -apple-system, sans-serif; }
+  .panel { fill: #f6f7ff; stroke: #ccd0e9; }
+  .rule { stroke: #cdd1e7; }
+  .muted { fill: #4d5680; }
+  .accent { fill: #5955bd; }
+  .track { fill: #e4e6f4; }
+  text { fill: currentColor; }
+  @media (prefers-color-scheme: dark) {
+    svg { color: #eef0ff; }
+    .panel { fill: #171b32; stroke: #424973; }
+    .rule { stroke: #414a72; }
+    .muted { fill: #bdc4e5; }
+    .accent { fill: #aaa3ff; }
+    .track { fill: #303751; }
+  }
+</style>
+<rect class="panel" x="1" y="1" width="558" height="206" rx="16"/>
+<text x="30" y="49" font-size="32" font-weight="700" class="" text-anchor="start">GitHub milestones</text>
+<text x="30" y="80" font-size="19" font-weight="400" class="muted" text-anchor="start">Public GitHub activity · Active days in the last year</text>
+<rect class="track" x="29" y="104" width="146" height="80" rx="10"/>
+<text x="102" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">1</text>
+<text x="102" y="168" font-size="18" font-weight="400" class="" text-anchor="middle">Stars earned</text>
+<rect class="track" x="207" y="104" width="146" height="80" rx="10"/>
+<text x="280" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">0</text>
+<text x="280" y="168" font-size="18" font-weight="400" class="" text-anchor="middle">Merged PRs</text>
+<rect class="track" x="385" y="104" width="146" height="80" rx="10"/>
+<text x="458" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">21</text>
+<text x="458" y="168" font-size="18" font-weight="400" class="" text-anchor="middle">Active days</text>
+</svg>

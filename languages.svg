@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="335" viewBox="0 0 560 335" role="img" aria-labelledby="title">
+<title id="title">Language distribution by bytes</title>
+<style>
+  svg { color: #202752; font-family: system-ui, -apple-system, sans-serif; }
+  .panel { fill: #f6f7ff; stroke: #ccd0e9; }
+  .rule { stroke: #cdd1e7; }
+  .muted { fill: #4d5680; }
+  .accent { fill: #5955bd; }
+  .track { fill: #e4e6f4; }
+  text { fill: currentColor; }
+  @media (prefers-color-scheme: dark) {
+    svg { color: #eef0ff; }
+    .panel { fill: #171b32; stroke: #424973; }
+    .rule { stroke: #414a72; }
+    .muted { fill: #bdc4e5; }
+    .accent { fill: #aaa3ff; }
+    .track { fill: #303751; }
+  }
+</style>
+<rect class="panel" x="1" y="1" width="558" height="333" rx="16"/>
+<text x="30" y="46" font-size="32" font-weight="700" class="" text-anchor="start">Most used languages</text>
+<text x="30" y="76" font-size="20" font-weight="400" class="muted" text-anchor="start">Code bytes in owned public, non-fork repositories</text>
+<text x="32" y="114" font-size="21" font-weight="550" class="" text-anchor="start">JavaScript</text>
+<text x="528" y="114" font-size="21" font-weight="400" class="muted" text-anchor="end">56.5%</text>
+<rect class="track" x="32" y="123" width="496" height="6" rx="3"/>
+<rect class="accent" x="32" y="123" width="280.2" height="6" rx="3"/>
+<text x="32" y="158" font-size="21" font-weight="550" class="" text-anchor="start">TypeScript</text>
+<text x="528" y="158" font-size="21" font-weight="400" class="muted" text-anchor="end">28.6%</text>
+<rect class="track" x="32" y="167" width="496" height="6" rx="3"/>
+<rect class="accent" x="32" y="167" width="141.6" height="6" rx="3"/>
+<text x="32" y="202" font-size="21" font-weight="550" class="" text-anchor="start">PLpgSQL</text>
+<text x="528" y="202" font-size="21" font-weight="400" class="muted" text-anchor="end">14.5%</text>
+<rect class="track" x="32" y="211" width="496" height="6" rx="3"/>
+<rect class="accent" x="32" y="211" width="72.1" height="6" rx="3"/>
+<text x="32" y="246" font-size="21" font-weight="550" class="" text-anchor="start">PowerShell</text>
+<text x="528" y="246" font-size="21" font-weight="400" class="muted" text-anchor="end">0.1%</text>
+<rect class="track" x="32" y="255" width="496" height="6" rx="3"/>
+<rect class="accent" x="32" y="255" width="0.7" height="6" rx="3"/>
+<text x="32" y="290" font-size="21" font-weight="550" class="" text-anchor="start">CSS</text>
+<text x="528" y="290" font-size="21" font-weight="400" class="muted" text-anchor="end">0.1%</text>
+<rect class="track" x="32" y="299" width="496" height="6" rx="3"/>
+<rect class="accent" x="32" y="299" width="0.7" height="6" rx="3"/>
+</svg>
