@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="720" alt="Nguyen Hai Lam — AI • Automation • Development">
-  <br>
-  <img src="./assets/rabbit.gif" width="340" alt="An animated rabbit eating a dandelion">
+  <img src="./assets/dungtroc.gif" width="220" alt="Animated clip of a man speaking">
   <h1>Hi, I'm Hai Lam 👋</h1>
   <img src="./assets/typing.svg" width="600" alt="Aspiring AI &amp; Automation Developer. Student at UTT. Exploring AI Agents &amp; Intelligent Systems. Building Software &amp; Automation Solutions. Always Learning, Always Building.">
   <p>
