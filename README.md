@@ -2,6 +2,7 @@
   <img src="./assets/dungtroc.gif" width="220" alt="Animated clip of a man speaking">
   <h1>Hi, I'm Hai Lam 👋</h1>
   <img src="./assets/typing.svg" width="600" alt="Aspiring AI &amp; Automation Developer. Student at UTT. Exploring AI Agents &amp; Intelligent Systems. Building Software &amp; Automation Solutions. Always Learning, Always Building.">
+  <p><img src="./assets/rabbit.gif" width="180" alt="An animated rabbit eating a dandelion"></p>
   <p>
     <a href="https://web.facebook.com/hlam.126?locale=vi_VN"><img src="./assets/facebook.svg" width="116" height="34" alt="Facebook"></a>
     <a href="https://www.instagram.com/nlam_126/"><img src="./assets/instagram.svg" width="116" height="34" alt="Instagram"></a>
