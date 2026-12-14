@@ -23,7 +23,7 @@
 <text x="32" y="114" font-size="21" font-weight="550" class="" text-anchor="start">JavaScript</text>
 <text x="528" y="114" font-size="21" font-weight="400" class="muted" text-anchor="end">56.5%</text>
 <rect class="track" x="32" y="123" width="496" height="6" rx="3"/>
-<rect class="accent" x="32" y="123" width="280.2" height="6" rx="3"/>
+<rect class="accent" x="32" y="123" width="280.3" height="6" rx="3"/>
 <text x="32" y="158" font-size="21" font-weight="550" class="" text-anchor="start">TypeScript</text>
 <text x="528" y="158" font-size="21" font-weight="400" class="muted" text-anchor="end">28.6%</text>
 <rect class="track" x="32" y="167" width="496" height="6" rx="3"/>
