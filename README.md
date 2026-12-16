@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/dungtroc.gif" width="220" alt="Animated clip of a man speaking">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hipeenut/hipeenut/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/hipeenut/hipeenut/output/snake-light.svg" width="720" alt="An animated snake tracing my GitHub contribution calendar">
+  </picture>
   <h1>Hi, I'm Hai Lam 👋</h1>
   <img src="./assets/typing.svg" width="600" alt="Aspiring AI &amp; Automation Developer. Student at UTT. Exploring AI Agents &amp; Intelligent Systems. Building Software &amp; Automation Solutions. Always Learning, Always Building.">
   <p><img src="./assets/rabbit.gif" width="180" alt="An animated rabbit eating a dandelion"></p>
@@ -7,7 +10,8 @@
     <a href="https://web.facebook.com/hlam.126?locale=vi_VN"><img src="./assets/facebook.svg" width="116" height="34" alt="Facebook"></a>
     <a href="https://www.instagram.com/nlam_126/"><img src="./assets/instagram.svg" width="116" height="34" alt="Instagram"></a>
   </p>
-  <img src="https://komarev.com/ghpvc/?username=iamhailam&amp;color=4338ca&amp;style=flat&amp;label=Profile+Views" alt="Profile views">
+  <p><a href="https://hipeenut.pages.dev/">Personal website</a></p>
+  <img src="https://komarev.com/ghpvc/?username=hipeenut&amp;color=4338ca&amp;style=flat&amp;label=Profile+Views" alt="Profile views">
 </div>
 
 ## About Me
@@ -28,33 +32,26 @@ I'm a student at the **University of Transport Technology (UTT)** and an aspirin
 
 ## Featured Projects
 
-- **[LUCID](https://github.com/iamhailam/LUCID)** — Fashion e-commerce with inventory management, promotions, and order processing. Built with React, Express, and PostgreSQL.
-- **[WebDesign](https://github.com/iamhailam/WebDesign)** — Fashion retail storefront and back-office web app using TypeScript, React, Express, and PostgreSQL.
+- **[LUCID](https://github.com/hipeenut/LUCID)** — Fashion e-commerce with inventory management, promotions, and order processing. Built with React, Express, and PostgreSQL.
+- **[WebDesign](https://github.com/hipeenut/WebDesign)** — Fashion retail storefront and back-office web app using TypeScript, React, Express, and PostgreSQL.
 - **Football Content Studio** — AI-assisted football content creation and video production.
 - **VocabSpace** — An English vocabulary learning platform.
 
 ## GitHub Activity
 
-<a href="https://github.com/iamhailam?tab=overview"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/activity.svg" width="720" alt="Weekly GitHub contributions over the last year"></a>
+<a href="https://github.com/hipeenut?tab=overview"><img src="https://raw.githubusercontent.com/hipeenut/hipeenut/output/activity.svg" width="720" alt="Weekly GitHub contributions over the last year"></a>
 
-[View my contribution calendar on GitHub](https://github.com/users/iamhailam/contributions)
+[View my contribution calendar on GitHub](https://github.com/users/hipeenut/contributions)
 
 ## GitHub Trophies
 
-<a href="https://github.com/iamhailam?tab=repositories"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/trophies.svg" width="560" alt="GitHub milestones based on earned stars, merged pull requests, and days with contributions"></a>
+<a href="https://github.com/hipeenut?tab=repositories"><img src="https://raw.githubusercontent.com/hipeenut/hipeenut/output/trophies.svg" width="560" alt="GitHub milestones based on earned stars, merged pull requests, and days with contributions"></a>
 
 ## GitHub Statistics
 
-<a href="https://github.com/iamhailam"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/statistics.svg" width="560" alt="GitHub statistics for public repos, stars, commits, pull requests, and issues, plus contributions, current streak, and longest streak in the last year"></a>
+<a href="https://github.com/hipeenut"><img src="https://raw.githubusercontent.com/hipeenut/hipeenut/output/statistics.svg" width="560" alt="GitHub statistics for public repos, stars, commits, pull requests, and issues, plus contributions, current streak, and longest streak in the last year"></a>
 <br>
-<a href="https://github.com/iamhailam?tab=repositories"><img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/languages.svg" width="560" alt="Most represented languages by bytes in my public repositories"></a>
-
-## Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamhailam/iamhailam/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/iamhailam/iamhailam/output/snake-light.svg" width="720" alt="An animated snake tracing my GitHub contribution calendar">
-</picture>
+<a href="https://github.com/hipeenut?tab=repositories"><img src="https://raw.githubusercontent.com/hipeenut/hipeenut/output/languages.svg" width="560" alt="Most represented languages by bytes in my public repositories"></a>
 
 <div align="center">
   <img src="./assets/footer.svg" width="720" alt="">

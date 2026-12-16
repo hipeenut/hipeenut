@@ -52,7 +52,7 @@ def github(path, payload=None):
         data=body,
         headers={
             "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
-            "User-Agent": "iamhailam-profile",
+            "User-Agent": "hipeenut-profile",
             "Accept": "application/vnd.github+json",
             "Content-Type": "application/json",
             "X-GitHub-Api-Version": "2022-11-28",
