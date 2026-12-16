@@ -22,12 +22,12 @@
 <text x="34" y="82" font-size="23" font-weight="400" class="muted" text-anchor="start">Dec 14, 2025 – Dec 16, 2026</text>
 <path class="rule" d="M34 182h652"/>
 <rect class="accent" x="46.3" y="179.0" width="9.3" height="2.0" rx="2"><title>Week of 2025-12-21: 1</title></rect>
-<rect class="accent" x="598.2" y="174.6" width="9.3" height="6.4" rx="2"><title>Week of 2026-11-01: 5</title></rect>
-<rect class="accent" x="622.7" y="163.2" width="9.3" height="17.8" rx="2"><title>Week of 2026-11-15: 14</title></rect>
-<rect class="accent" x="634.9" y="170.8" width="9.3" height="10.2" rx="2"><title>Week of 2026-11-22: 8</title></rect>
-<rect class="accent" x="647.2" y="102.0" width="9.3" height="79.0" rx="2"><title>Week of 2026-11-29: 62</title></rect>
-<rect class="accent" x="659.5" y="153.0" width="9.3" height="28.0" rx="2"><title>Week of 2026-12-06: 22</title></rect>
-<rect class="accent" x="671.7" y="156.8" width="9.3" height="24.2" rx="2"><title>Week of 2026-12-13: 19</title></rect>
+<rect class="accent" x="598.2" y="174.7" width="9.3" height="6.3" rx="2"><title>Week of 2026-11-01: 5</title></rect>
+<rect class="accent" x="622.7" y="163.4" width="9.3" height="17.6" rx="2"><title>Week of 2026-11-15: 14</title></rect>
+<rect class="accent" x="634.9" y="171.0" width="9.3" height="10.0" rx="2"><title>Week of 2026-11-22: 8</title></rect>
+<rect class="accent" x="647.2" y="102.0" width="9.3" height="79.0" rx="2"><title>Week of 2026-11-29: 63</title></rect>
+<rect class="accent" x="659.5" y="153.4" width="9.3" height="27.6" rx="2"><title>Week of 2026-12-06: 22</title></rect>
+<rect class="accent" x="671.7" y="157.2" width="9.3" height="23.8" rx="2"><title>Week of 2026-12-13: 19</title></rect>
 <text x="34" y="220" font-size="24" font-weight="400" class="muted" text-anchor="start">Dec</text>
 <text x="251" y="220" font-size="24" font-weight="400" class="muted" text-anchor="middle">Apr</text>
 <text x="468" y="220" font-size="24" font-weight="400" class="muted" text-anchor="middle">Aug</text>
