@@ -27,6 +27,6 @@
 <text x="280" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">0</text>
 <text x="280" y="168" font-size="18" font-weight="400" class="" text-anchor="middle">Merged PRs</text>
 <rect class="track" x="385" y="104" width="146" height="80" rx="10"/>
-<text x="458" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">22</text>
+<text x="458" y="142" font-size="31" font-weight="750" class="accent" text-anchor="middle">23</text>
 <text x="458" y="168" font-size="18" font-weight="400" class="" text-anchor="middle">Active days</text>
 </svg>
