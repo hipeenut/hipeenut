@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="244" viewBox="0 0 720 244" role="img" aria-labelledby="title">
-<title id="title">Weekly contributions from 2025-12-14 to 2026-12-18</title>
+<title id="title">Weekly contributions from 2025-12-14 to 2026-12-19</title>
 <style>
   svg { color: #202752; font-family: system-ui, -apple-system, sans-serif; }
   .panel { fill: #f6f7ff; stroke: #ccd0e9; }
@@ -19,7 +19,7 @@
 </style>
 <rect class="panel" x="1" y="1" width="718" height="242" rx="16"/>
 <text x="34" y="49" font-size="32" font-weight="700" class="" text-anchor="start">Weekly contributions</text>
-<text x="34" y="82" font-size="23" font-weight="400" class="muted" text-anchor="start">Dec 14, 2025 – Dec 18, 2026</text>
+<text x="34" y="82" font-size="23" font-weight="400" class="muted" text-anchor="start">Dec 14, 2025 – Dec 19, 2026</text>
 <path class="rule" d="M34 182h652"/>
 <rect class="accent" x="46.3" y="179.0" width="9.3" height="2.0" rx="2"><title>Week of 2025-12-21: 1</title></rect>
 <rect class="accent" x="598.2" y="174.7" width="9.3" height="6.3" rx="2"><title>Week of 2026-11-01: 5</title></rect>
